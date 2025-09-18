@@ -1,0 +1,53 @@
+:root{
+    --success-color: #4CAF50;
+    --error-color: #F44336;
+    --background-white: #fff;
+}
+
+.modal-alert {
+    width: 100%;
+    height: 100vh;
+    position: fixed;
+    top: 0;
+    left: 0;
+    display: none;
+    justify-content: center;
+    align-items: center;
+    z-index: 3000;
+}
+
+.modal-content-alert-success {
+    background: var(--background-white);
+    color: var(--success-color);
+    top: 10px;
+    left: 50%;
+    display: flex;
+    align-items: center; 
+    gap: 8px; 
+    z-index: 3000;
+    transform: translateX(-50%);
+    position: absolute;
+    padding: 1rem 20px;
+    height: fit-content;
+    text-align: left;
+    border-radius: 8px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+}
+
+.modal-content-alert-error {
+    background: var(--background-white);
+    color: var(--error-color);
+    top: 10px;
+    left: 50%;
+    display: flex; 
+    align-items: center;
+    gap: 8px;
+    z-index: 3000;
+    transform: translateX(-50%);
+    position: absolute;
+    padding: 1rem 20px;
+    height: fit-content;
+    border-radius: 8px;
+    text-align: left;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+}
